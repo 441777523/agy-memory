@@ -1,0 +1,6 @@
+memory/MEMORY.md
+memory/MEMORY.archive.md
+memory/MEMORY.gemini.md
+memory/MEMORY.handoff.md
+*.bak-*
+.DS_Store
