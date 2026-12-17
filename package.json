@@ -1,0 +1,34 @@
+{
+  "name": "agy-memory",
+  "version": "0.1.2",
+  "description": "Lightweight persistent cross-session memory plugin for Antigravity: minimal pointer rule, append-only MEMORY.md fact store, archive search, and cross-agent handoff.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SoftSky (441777523)",
+  "homepage": "https://github.com/441777523/agy-memory",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/441777523/agy-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/441777523/agy-memory/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "memory",
+    "persistence",
+    "context",
+    "cross-session"
+  ],
+  "files": [
+    "plugin.json",
+    "assets/",
+    "rules/",
+    "memory/MEMORY.example.md",
+    "README.md",
+    "README_EN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}

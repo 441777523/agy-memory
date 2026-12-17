@@ -9,6 +9,8 @@
 *零依赖 · 极低上下文开销（规则仅 ~10 行）· 与 Gemini Local Master Hub 共享记忆互通 · 严防记忆膨胀*
 
 <p>
+  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/SoftSky%20%E5%85%A8%E7%90%83%E7%BE%8A%E6%AF%9B%E7%BD%91-7500%2B%20%E5%85%8D%E8%B4%B9%20AI%2F%E4%BA%91%E8%B5%84%E6%BA%90-ff6b00?style=flat-square&logo=cloudflare&logoColor=white" alt="SoftSky 全球 AI & 云全免费资源雷达" /></a>
+  <a href="https://www.npmjs.com/package/agy-memory"><img src="https://img.shields.io/npm/v/agy-memory?style=flat-square&logo=npm&label=npm&color=007ec6" alt="npm" /></a>
   <a href="https://github.com/441777523/agy-memory/releases"><img src="https://img.shields.io/github/v/release/441777523/agy-memory?style=flat-square&color=8b5cf6" alt="Release" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/441777523/agy-memory?style=flat-square&color=16a34a" alt="License" /></a>
   <img src="https://img.shields.io/badge/QQ%E4%BA%A4%E6%B5%81%E7%BE%A4-1103202551-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ 交流群 1103202551" />
@@ -21,6 +23,10 @@
 </div>
 
 ---
+
+> [!TIP]
+> ### 🔥 站长力荐 · 全球免费 AI & 云资源雷达：[**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new)
+> 实时聚合全球 **7,500+** 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU、纯净住宅 IP 与域名资源，每 10 分钟自动巡检去重！👉 立即白嫖：[**wool.softsky.site**](https://wool.softsky.site/?sort=new) ｜ 开源雷达仓：[**441777523/softsky-ai-free-radar**](https://github.com/441777523/softsky-ai-free-radar)
 
 ## 设计理念
 
